@@ -1,0 +1,21 @@
+name: Arcade sharing browser checks
+on:
+  push:
+    branches: [vp/score-sharing-pilot]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test vp-arcade-share.test.cjs
+      - run: npm install --no-save --no-package-lock playwright@1.55.1
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/arcade-share-browser.cjs
