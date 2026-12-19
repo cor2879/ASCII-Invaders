@@ -1,14 +1,12 @@
 name: Arcade sharing browser checks
 on:
-  push:
-    branches: [vp/score-sharing-pilot]
   pull_request:
     branches: [main]
 permissions:
   contents: read
 jobs:
   browser:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
