@@ -1,0 +1,11 @@
+.vp-share-panel[hidden], .vp-share-panel textarea[hidden] {display:none!important}
+.vp-share-panel{width:min(900px,calc(100% - 20px));padding:8px 12px;margin:5px auto;color:#dcecf7;background:#091321;border:1px solid #167b85;font-family:monospace;text-align:center;line-height:1.3}
+.vp-share-panel h2{font-size:17px;color:#54f5ef;margin:0 0 3px}
+.vp-share-panel p{font-size:13px;margin:3px 0}
+.vp-share-actions{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:6px}
+.vp-share-actions button,.vp-share-actions a{font:bold 12px monospace;border:1px solid #248f9a;background:#102638;color:#abffff;border-radius:4px;padding:8px;min-height:40px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;cursor:pointer}
+.vp-share-actions button:hover,.vp-share-actions a:hover{background:#23475b}
+.vp-share-actions button:focus-visible,.vp-share-actions a:focus-visible{outline:2px solid #ffde75;outline-offset:2px}
+.vp-share-panel textarea{width:100%;height:65px;margin-top:5px;color:white;background:#111e28;border:1px solid #4d9ba3;padding:6px;resize:vertical;font:12px monospace;user-select:text}
+.vp-share-status:empty{display:none}
+.vp-share-status{color:#ffde75}
